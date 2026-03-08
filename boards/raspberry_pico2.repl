@@ -1,0 +1,6 @@
+using "../cores/rp2350.repl"
+
+led: Miscellaneous.LED @ gpio 25
+
+gpio:
+    25 -> led@0

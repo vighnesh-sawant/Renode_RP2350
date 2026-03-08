@@ -1,12 +1,11 @@
-$machine_name?="rasbperry_pico"
-$platform_file?=$ORIGIN/boards/raspberry_pico.repl
+$machine_name?="rasbperry_pico2"
+$platform_file?=$ORIGIN/boards/raspberry_pico2.repl
 $visualization_file?=$ORIGIN/visualization/raspberry_pico
 include $ORIGIN/boards/initialize_custom_board.resc
 
-sysbus LoadELF $global.FIRMWARE
+sysbus LoadELF @blink.elf
 
-sysbus.cpu0 VectorTableOffset 0x00000000
-sysbus.cpu1 VectorTableOffset 0x00000000
-
-
+sysbus.cpu0 VectorTableOffset 0x10000000
+showAnalyzer sysbus.uart0
+sysbus LoadELF @bootroms/rp2350/arm-bootrom.elf
 

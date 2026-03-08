@@ -12,7 +12,6 @@ using Antmicro.Renode.Core.Structure;
 using Antmicro.Renode.Core.Structure.Registers;
 using Antmicro.Renode.Peripherals.Bus;
 using Antmicro.Renode.Peripherals.Miscellaneous;
-using Lucene.Net.Search;
 
 
 namespace Antmicro.Renode.Peripherals.I2C

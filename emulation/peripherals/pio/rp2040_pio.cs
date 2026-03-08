@@ -15,6 +15,15 @@ using System.Runtime.InteropServices;
 using System.Diagnostics;
 using System.Collections;
 
+// void (int a)
+public delegate void ActionInt32(int a);
+
+// void (int a, uint b, uint c)
+public delegate void ActionInt32UInt32UInt32(int a, uint b, uint c);
+
+// uint (int a, uint b)
+public delegate uint FuncUInt32Int32UInt32(int a, uint b);
+
 namespace Antmicro.Renode.Peripherals.CPU
 {
 
