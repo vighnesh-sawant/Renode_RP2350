@@ -3,7 +3,7 @@ $platform_file?=$ORIGIN/boards/raspberry_pico2.repl
 $visualization_file?=$ORIGIN/visualization/raspberry_pico
 include $ORIGIN/boards/initialize_custom_board.resc
 
-sysbus LoadELF @blink.elf
+sysbus LoadELF @uart 
 
 sysbus.cpu0 VectorTableOffset 0x10000000
 showAnalyzer sysbus.uart0
